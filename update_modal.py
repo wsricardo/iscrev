@@ -9,16 +9,16 @@ files = [
 en_support_html = '''
             <div class="dialog-section support-section">
                 <h4>Support the Project</h4>
-                <p>Help keep iScrev Notes light, independent, and evolving. You can support the project securely via Stripe.</p>
-                <a class="button-primary" style="background-color: #635bff; border-color: #635bff; margin-top: 10px;" href="https://donate.stripe.com/cNieV715daoJ55X8C47kc00" target="_blank" rel="noopener noreferrer">Donate securely via Stripe</a>
+                <p>Help keep iScrev Notes light, independent, and evolving. Support the project securely via PIX.</p>
+                <a class="button-primary" style="margin-top: 10px;" href="support.html">Support via PIX</a>
             </div>
 '''
 
 pt_support_html = '''
             <div class="dialog-section support-section">
                 <h4>Apoie o Projeto</h4>
-                <p>Ajude a manter o iScrev Notes leve, independente e em evolução. Você pode apoiar o projeto de forma segura via Stripe.</p>
-                <a class="button-primary" style="background-color: #635bff; border-color: #635bff; margin-top: 10px;" href="https://donate.stripe.com/cNieV715daoJ55X8C47kc00" target="_blank" rel="noopener noreferrer">Doar com segurança via Stripe</a>
+                <p>Ajude a manter o iScrev Notes leve, independente e em evolução. Você pode apoiar o projeto de forma segura via PIX.</p>
+                <a class="button-primary" style="margin-top: 10px;" href="apoio.html">Doar via PIX</a>
             </div>
 '''
 

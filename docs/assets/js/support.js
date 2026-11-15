@@ -11,7 +11,7 @@ var CONFIG = Object.freeze({
 var COPY = {
   pt: {
     'meta.title': 'Apoie o iScrev Notes | Projeto independente de escrita e estudo',
-    'meta.description': 'Apoie o iScrev Notes via PIX ou Stripe e ajude a manter o projeto independente. Opções seguras para o Brasil e exterior.',
+    'meta.description': 'Apoie o iScrev Notes via PIX e ajude a manter o projeto independente.',
     'skip': 'Pular para o conteudo principal',
     'brand.sub': 'texto, fórmulas e traços em harmonia',
     'brand.aria': 'iScrev Notes página inicial',
@@ -25,10 +25,9 @@ var COPY = {
     'nav.app': 'Abrir diário',
     'hero.eyebrow': 'Apoio ao projeto',
     'hero.title_html': 'Mantenha o iScrev Notes<br>leve, independente e em evolução.',
-    'hero.lead': 'Se o app te ajuda a escrever, estudar ou organizar ideias, apoie o projeto de forma segura. Escolha o PIX (para transferências no Brasil) ou a plataforma Stripe (para contribuições globais via Cartão, Apple Pay ou Google Pay com segurança certificada).',
+    'hero.lead': 'Se o app te ajuda a escrever, estudar ou organizar ideias, apoie o projeto de forma segura via PIX.',
     'hero.primary': 'Ver apoio via PIX',
     'hero.secondary': 'Abrir o app',
-    'hero.stripe_btn': 'Doar com segurança via Stripe',
     'hero.meta.1': 'Persistência local',
     'hero.meta.2': 'Markdown e LaTeX',
     'hero.meta.3': 'Escrita à mão',
@@ -43,7 +42,7 @@ var COPY = {
     'story.eyebrow': 'Por que existe esta página',
     'story.title': 'Contribuições ajudam a manter o projeto com autonomia e continuidade.',
     'story.p1': 'O iScrev Notes nasceu como um projeto independente para reunir escrita, LaTeX e traços livres no navegador sem exigir conta para o uso básico e com persistência prioritariamente local.',
-    'story.p2': 'A página Support precisa refletir esse mesmo caráter: acolhedora, clara e direta. Por isso, ela oferece caminhos diretos e seguros via PIX ou Stripe.',
+    'story.p2': 'A página Support precisa refletir esse mesmo caráter: acolhedora, clara e direta. Por isso, ela oferece um caminho direto e seguro via PIX.',
     'trust.1.title': 'Apoio via PIX nesta fase',
     'trust.1.body': 'Hoje a página trabalha unicamente com PIX, em um fluxo direto para quem pode transferir em real brasileiro.',
     'trust.2.title': 'Transferência manual e transparente',
@@ -54,15 +53,14 @@ var COPY = {
     'trust.4.body_html': 'Se surgir alguma dúvida sobre o apoio atual ou sobre opções futuras, escreva para <a href="mailto:iscrev.tech@gmail.com">iscrev.tech@gmail.com</a>.',
     'donate.eyebrow': 'Formas de apoio',
     'donate.title': 'Escolha um valor e use a chave PIX com calma.',
-    'donate.lead': 'Apoie de duas formas seguras: PIX para quem está no Brasil, ou via Stripe (Cartão, Apple/Google Pay) para contribuições de qualquer lugar do mundo.',
-    'donate.note_html': 'O iScrev não processa cartões localmente. Pagamentos com cartão são processados e protegidos pela infraestrutura global da Stripe. Dúvidas podem ser tratadas pela <a href="contato.html">página de contato</a>.',
+    'donate.lead': 'Apoie o projeto de forma segura via PIX.',
+    'donate.note_html': 'A transferência PIX é concluída com segurança no aplicativo do seu banco. Dúvidas podem ser tratadas pela <a href="contato.html">página de contato</a>.',
     'donate.info': 'O valor sugerido mínimo para apoio é a partir de R$ 1, mas você é livre para contribuir com o montante que desejar.',
     'method.1.title': 'PIX no Brasil',
     'method.1.body': 'Fluxo atual de apoio financeiro do projeto: direto, simples e alinhado à fase presente do iScrev Notes.',
     'method.2.title': 'Valor sugerido ou livre',
     'method.2.body': 'Escolha um valor pré-definido ou digite outro e use esse montante como referência ao fazer a transferência.',
     'method.3.title': 'Pagamentos Globais',
-    'method.3.body': 'Apoie de qualquer lugar do mundo usando Cartão de Crédito, Apple Pay ou Google Pay através da infraestrutura da Stripe.',
     'card.kicker': 'Apoio via PIX',
     'card.title': 'Escolha um valor e copie a chave',
     'card.sub': 'Valores em real brasileiro',
@@ -75,8 +73,6 @@ var COPY = {
     'pix.note': 'Use o valor acima como referência e faça a transferência com a chave PIX abaixo. A confirmação acontece de forma segura no app do seu banco.',
     'pix.keyLabel': 'Chave PIX atual',
     'pix.copy': 'Copiar chave',
-    'stripe.hint': 'Pagamento seguro via Apple Pay, Google Pay ou Cartão de Crédito.',
-    'stripe.btn': 'Apoiar via Stripe',
     'pix.help_html': 'Para dúvidas sobre o projeto ou pagamentos, escreva para <a href="mailto:iscrev.tech@gmail.com">iscrev.tech@gmail.com</a>.',
     'pix.copied': 'Chave PIX copiada.',
     'impact.eyebrow': 'Para onde vai o apoio',
@@ -96,16 +92,16 @@ var COPY = {
     'detail.2.title': 'Contato sobre apoio',
     'detail.2.body_html': '<a href="mailto:iscrev.tech@gmail.com">iscrev.tech@gmail.com</a>',
     'detail.3.title': 'Método atual',
-    'detail.3.body': 'PIX (Brasil) e Stripe (Global).',
+    'detail.3.body': 'PIX (Brasil).',
     'detail.4.title': 'Próximos passos',
-    'detail.4.body': 'Apoio habilitado globalmente.',
+    'detail.4.body': 'Apoio disponível em real brasileiro.',
     'footer.title': 'Se o iScrev Notes já te ajuda hoje, o apoio ajuda a mantê-lo vivo amanhã.',
     'footer.body': 'Você pode apoiar agora via PIX, abrir o app ou entrar em contato para tratar de dúvidas sobre o projeto, privacidade ou pagamento.',
     'footer.primary': 'Abrir iScrev Notes',
     'footer.secondary': 'Falar sobre apoio',
     'footer.meta.1': 'Projeto independente',
     'footer.meta.2': 'Apoio via PIX',
-    'footer.meta.3': 'Pagamentos globais via Stripe',
+    'footer.meta.3': 'Transferências em real brasileiro',
     'footer.legal_html': 'Privacidade e uso responsável: o iScrev Notes salva entradas e preferências principalmente no seu próprio navegador; veja a <a href="privacidade.html#privacidade">Política de Privacidade</a>, os <a href="privacidade.html#termos">Termos de Uso</a> e a <a href="contato.html">página de contato</a> para detalhes sobre tratamento de dados, recursos técnicos externos e canais de solicitação.'
   },
   en: {
@@ -124,10 +120,9 @@ var COPY = {
     'nav.app': 'Open diary',
     'hero.eyebrow': 'Project support',
     'hero.title_html': 'Help keep iScrev Notes<br>light, independent and evolving.',
-    'hero.lead': 'If the app helps you write, study or organize ideas, you can support the project securely. Choose PIX (for transfers in Brazil) or the Stripe platform (for global contributions via Credit Card, Apple Pay or Google Pay with certified security).',
+    'hero.lead': 'If the app helps you write, study or organize ideas, you can support the project securely via PIX.',
     'hero.primary': 'View PIX support',
     'hero.secondary': 'Open the app',
-    'hero.stripe_btn': 'Donate securely via Stripe',
     'hero.meta.1': 'Local-first persistence',
     'hero.meta.2': 'Markdown and LaTeX',
     'hero.meta.3': 'Handwriting',
@@ -153,8 +148,8 @@ var COPY = {
     'trust.4.body_html': 'If you have any question about the current support flow or future options, write to <a href="mailto:iscrev.tech@gmail.com">iscrev.tech@gmail.com</a>.',
     'donate.eyebrow': 'Ways to support',
     'donate.title': 'Support the project development',
-    'donate.lead': 'You can securely support the project via Stripe using Credit Card, Apple Pay, or Google Pay from anywhere in the world.',
-    'donate.note_html': 'This page uses Stripe\'s secure global infrastructure to process payments. Questions can be addressed via the <a href="contact.html">contact page</a>.',
+    'donate.lead': 'Support the project securely via PIX.',
+    'donate.note_html': 'PIX transfers are completed securely in your banking app. Questions can be addressed via the <a href="contact.html">contact page</a>.',
     'donate.info': 'The suggested minimum support is starting from $1, but you are free to contribute with any amount you wish.',
     'method.1.title': 'PIX in Brazil',
     'method.1.body': 'The current financial support flow for the project: direct, simple and aligned with the present stage of iScrev Notes.',
@@ -174,8 +169,6 @@ var COPY = {
     'pix.note': 'Use the amount above as a reference and complete the transfer with the PIX key below. Confirmation happens securely in your banking app.',
     'pix.keyLabel': 'Current PIX key',
     'pix.copy': 'Copy key',
-    'stripe.hint': 'Secure payment via Apple Pay, Google Pay, or Credit Card.',
-    'stripe.btn': 'Support via Stripe',
     'pix.help_html': 'If you have questions about the project or payments, write to <a href="mailto:iscrev.tech@gmail.com">iscrev.tech@gmail.com</a>.',
     'pix.copied': 'PIX key copied.',
     'impact.eyebrow': 'Where support goes',
@@ -195,16 +188,16 @@ var COPY = {
     'detail.2.title': 'Support contact',
     'detail.2.body_html': '<a href="mailto:iscrev.tech@gmail.com">iscrev.tech@gmail.com</a>',
     'detail.3.title': 'Current method',
-    'detail.3.body': 'Stripe (Card, Apple/Google Pay) globally.',
+    'detail.3.body': 'PIX (Brazil).',
     'detail.4.title': 'Next step',
-    'detail.4.body': 'Support enabled for users worldwide.',
+    'detail.4.body': 'PIX support available in Brazilian reais.',
     'footer.title': 'If iScrev Notes already helps you today, support helps keep it alive tomorrow.',
     'footer.body': 'You can support the project via PIX now, open the app, or get in touch with questions about the project, privacy or payments.',
     'footer.primary': 'Open iScrev Notes',
     'footer.secondary': 'Talk about support',
     'footer.meta.1': 'Independent project',
     'footer.meta.2': 'Support via PIX',
-    'footer.meta.3': 'Global payments via Stripe',
+    'footer.meta.3': 'Transfers in Brazilian reais',
     'footer.legal_html': 'Privacy and responsible use: iScrev Notes stores entries and preferences mainly in your own browser; see the <a href="privacy.html#privacy-policy">Privacy Policy</a>, <a href="privacy.html#terms-of-use">Terms of Use</a> and the <a href="contact.html">contact page</a> for details about data handling, external technical resources and request channels.'
   }
 };
@@ -337,11 +330,7 @@ function applyCopy() {
 
   var pixFlow = document.getElementById('support-pix-flow');
   
-  if (lang === 'pt') {
-      if(pixFlow) pixFlow.style.display = 'block';
-  } else {
-      if(pixFlow) pixFlow.style.display = 'none';
-  }
+  if (pixFlow) pixFlow.style.display = 'block';
   if (dom.pixKeyValue) dom.pixKeyValue.textContent = CONFIG.pix.key;
   if (dom.supportCardIcon) dom.supportCardIcon.textContent = CONFIG.pix.label;
 }

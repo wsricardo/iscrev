@@ -937,6 +937,7 @@ main:focus{
   via .fs-icon-expand / .fs-icon-compress controlados por JS.
 */
 #btn-home,
+#btn-xboard,
 #btn-fullscreen{
   background:none;
   border:none;
@@ -955,12 +956,14 @@ main:focus{
   flex-shrink:0;
 }
 #btn-home:hover,
+#btn-xboard:hover,
 #btn-fullscreen:hover{
   outline-color:var(--warm);
   color:#a07840;
   transform:translateY(-1px);
 }
-#btn-home{
+#btn-home,
+#btn-xboard{
   text-decoration:none;
 }
 #btn-fullscreen.is-fullscreen{
@@ -970,6 +973,7 @@ main:focus{
   box-shadow:0 2px 8px rgba(200,132,58,.4);
 }
 #btn-home svg,
+#btn-xboard svg,
 #btn-fullscreen svg{
   width:14px;
   height:14px;
@@ -977,6 +981,7 @@ main:focus{
 }
 /* Tooltip reutiliza o mesmo padrão ribbon das pílulas de idioma */
 #btn-home::after,
+#btn-xboard::after,
 #btn-fullscreen::after{
   content:attr(data-label);
   position:absolute;
@@ -998,6 +1003,7 @@ main:focus{
   z-index:50;
 }
 #btn-home::before,
+#btn-xboard::before,
 #btn-fullscreen::before{
   content:'';
   position:absolute;
@@ -1013,6 +1019,8 @@ main:focus{
 }
 #btn-home:hover::after,
 #btn-home:hover::before,
+#btn-xboard:hover::after,
+#btn-xboard:hover::before,
 #btn-fullscreen:hover::after,
 #btn-fullscreen:hover::before{
   opacity:1;
@@ -1101,6 +1109,8 @@ main:focus{
   .lang-btn::before,
   #btn-home::after,
   #btn-home::before,
+  #btn-xboard::after,
+  #btn-xboard::before,
   #btn-fullscreen::after,
   #btn-fullscreen::before,
   .btn-sidebar-toggle::after{
@@ -1249,6 +1259,7 @@ main:focus{
     width:56px;
   }
   #btn-home,
+  #btn-xboard,
   #btn-fullscreen{
     width:30px;
     height:28px;

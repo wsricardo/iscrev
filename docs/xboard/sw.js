@@ -1,14 +1,21 @@
-const CACHE_NAME = 'xboard-cache-v2.4';
+const CACHE_NAME = 'xboard-cache-v3.0.1';
 const urlsToCache = [
   './index.html',
+  './manifest.json',
   './css/style.css',
   './css/modals.css',
+  './js/libs/jspdf.umd.min.js',
   './js/core/canvas-engine.js',
   './js/core/history.js',
-  './js/modules/ui-manager.js',
+  './js/services/storage.js',
+  './js/modules/admin-panel.js',
+  './js/modules/background-manager.js',
+  './js/modules/i18n.js',
   './js/modules/media-viewer.js',
+  './js/modules/pdf-exporter.js',
+  './js/modules/pwa-manager.js',
   './js/modules/recorder.js',
-  './js/services/storage.js'
+  './js/modules/ui-manager.js'
 ];
 
 self.addEventListener('install', event => {
@@ -42,7 +49,7 @@ self.addEventListener('fetch', event => {
           }
           return networkResponse;
         }).catch(() => {
-          // Fallback silencioso
+          // Fallback silencioso offline
         });
         return response || fetchPromise;
       });

@@ -9,7 +9,7 @@ Lang: en
 One of our main goals with the iScrev ecosystem is to break the mold of sterile, purely utilitarian productivity tools. We believe that technology should feel as comfortable, inspiring, and natural as a well-worn physical notebook. Today, we want to take a visual journey through how iScrev fits into your daily life.
 
 <div style="text-align: center; margin: 20px 0;">
-    <img src="../images/iscrev_blog_art_1.png" alt="Oil painting of people in a cozy cafe using iScrev" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    <img src="/images/iscrev_blog_art_1.png" alt="Oil painting of people in a cozy cafe using iScrev" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
     <p style="color: #633737; font-size: 0.9em; font-style: italic; margin-top: 10px;">The classic warmth: Connecting ideas in a cozy environment.</p>
 </div>
 
@@ -20,7 +20,7 @@ Whether you're in a bustling urban cafe or a quiet neighborhood coffee shop, the
 It feels less like staring at a glowing screen and more like looking at a warm piece of paper illuminated by the ambient light of the room. This makes long sessions of reading, studying, or writing incredibly comfortable.
 
 <div style="text-align: center; margin: 20px 0;">
-    <img src="../images/iscrev_blog_art_2.png" alt="Professionals in an office using iScrev XBoard" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    <img src="/images/iscrev_blog_art_2.png" alt="Professionals in an office using iScrev XBoard" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
     <p style="color: #633737; font-size: 0.9em; font-style: italic; margin-top: 10px;">Modern collaboration: High-tech tools with a human touch.</p>
 </div>
 
@@ -29,7 +29,7 @@ It feels less like staring at a glowing screen and more like looking at a warm p
 The transition from a quiet study session to an active, collaborative environment should be seamless. With **iScrev XBoard**, professionals can bring their ideas to the forefront. Whether you're in a coworking space or a modern office, the digital whiteboard allows you to sketch concepts, annotate dynamically, and explain complex ideas to colleagues without the friction of complicated menus.
 
 <div style="text-align: center; margin: 20px 0;">
-    <img src="../images/iscrev_blog_art_3.png" alt="Friends in a sunny cafe using iScrev" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    <img src="/images/iscrev_blog_art_3.png" alt="Friends in a sunny cafe using iScrev" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
     <p style="color: #633737; font-size: 0.9em; font-style: italic; margin-top: 10px;">Relaxed creativity: Sharing ideas should always feel this natural.</p>
 </div>
 

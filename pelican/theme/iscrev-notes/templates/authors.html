@@ -1,30 +1,20 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-  <head>
-      <title>iScrev Notes Blog - Authors</title>
-      <meta charset="utf-8" />
-      <meta name="generator" content="Pelican" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  </head>
+{% extends "base.html" %}
 
-  <body>
-      <header>
-          <hgroup><h1><a href="/">iScrev Notes Blog</a></h1></hgroup>
-          <nav><ul>
-                <li><a href="/category/anuncios.html" >Anuncios</a></li>
-          </ul></nav>
-      </header>
-      <main>
-    <h2>Authors on iScrev Notes Blog</h2>
-    <ul>
-            <li><a href="/author/wsricardo.html">WSRicardo</a> (1)</li>
+{% block title %}{{ SITENAME|striptags }} - Authors{% endblock %}
+
+{% block content %}
+<section class="main-section main-section-1">
+    <div class="section-head">
+        <p class="eyebrow">Blog</p>
+        <h1>{% if DEFAULT_LANG == 'pt' %}Autores{% else %}Authors{% endif %}</h1>
+    </div>
+    <ul class="detail-list">
+        {% for author, articles in authors|sort %}
+        <li>
+            <strong><a href="{{ SITEURL }}/{{ articles[0].author.url }}">{{ author }}</a></strong>
+            <span>{{ articles|count }} {% if articles|count == 1 %}{% if DEFAULT_LANG == 'pt' %}artigo{% else %}article{% endif %}{% else %}{% if DEFAULT_LANG == 'pt' %}artigos{% else %}articles{% endif %}{% endif %}</span>
+        </li>
+        {% endfor %}
     </ul>
-      </main>
-      <footer>
-          <address>
-            Proudly powered by <a rel="nofollow" href="https://getpelican.com/">Pelican</a>,
-            which takes great advantage of <a rel="nofollow" href="https://www.python.org/">Python</a>.
-          </address>
-      </footer>
-  </body>
-</html>
+</section>
+{% endblock %}

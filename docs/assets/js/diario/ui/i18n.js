@@ -21,6 +21,8 @@ export let I18N = {
     /* Sidebar */
     'lang.label':   'Idioma:',
     'home.link':    'Início',
+    'xboard.link':  'Lousa XBoard',
+    'xboard.title': 'Abrir Lousa iScrev XBoard',
     'sidebar.show': 'Mostrar lista de entradas',
     'sidebar.hide': 'Ocultar lista de entradas',
     'fs.enter':     'Tela cheia',
@@ -98,8 +100,6 @@ export let I18N = {
     'sup.note': 'A página de apoio abre em outra aba para preservar sua sessão atual.',
     'sup.close': 'Agora não',
     'sup.open': 'Abrir página de apoio',
-    'sup.stripe.hint': 'Pagamento seguro via Apple Pay, Google Pay ou Cartão de Crédito.',
-    'sup.stripe.btn': 'Apoiar via Stripe',
     /* PIX copy */
     'pix.label': 'Apoie com PIX',
     'pix.copy': 'Copiar',
@@ -160,6 +160,8 @@ export let I18N = {
     /* Sidebar */
     'lang.label':   'Lang:',
     'home.link':    'Home',
+    'xboard.link':  'XBoard Canvas',
+    'xboard.title': 'Open iScrev XBoard Whiteboard',
     'sidebar.show': 'Show entry list',
     'sidebar.hide': 'Hide entry list',
     'fs.enter':     'Full screen',
@@ -237,8 +239,6 @@ export let I18N = {
     'sup.note': 'The support page opens in a new tab to preserve your current session.',
     'sup.close': 'Not now',
     'sup.open': 'Open support page',
-    'sup.stripe.hint': 'Secure payment via Apple Pay, Google Pay, or Credit Card.',
-    'sup.stripe.btn': 'Support via Stripe',
     /* PIX copy */
     'pix.label': 'Support with PIX (Brazil Only)',
     'pix.copy': 'Copy',
@@ -369,8 +369,6 @@ export function doApply(lang) {
       ['support-page-link',   'sup.open',      'text'],
       ['pix-label',           'pix.label',     'text'],
       ['copy-pix-label',      'pix.copy',      'text'],
-      ['support-stripe-hint', 'sup.stripe.hint', 'text'],
-      ['support-stripe-btn',  'sup.stripe.btn',  'text'],
       ['search-input',      'search.ph',     'ph'],
       ['entry-title',       'ed.title.ph',   'ph'],
       ['entry-raw',         'ed.body.ph',    'ph'],
@@ -415,16 +413,7 @@ export function doApply(lang) {
     }
 
     var supportPix = document.getElementById('support-pix-card');
-    var supportStripe = document.getElementById('support-stripe-card');
-    if (supportPix && supportStripe) {
-      if (lang === 'pt') {
-        supportPix.style.display = 'block';
-        supportStripe.style.display = 'block';
-      } else {
-        supportPix.style.display = 'none';
-        supportStripe.style.display = 'block';
-      }
-    }
+    if (supportPix) supportPix.style.display = 'block';
 
     syncSidebarToggleControl();
 
@@ -460,6 +449,15 @@ export function doApply(lang) {
       homeBtn.setAttribute('title', homeLabel);
       homeBtn.setAttribute('aria-label', homeLabel);
       homeBtn.setAttribute('href', lang === 'pt' ? 'pt.html' : 'index.html');
+    }
+
+    var xboardBtn = document.getElementById('btn-xboard');
+    if (xboardBtn) {
+      var xbLabel = t('xboard.link');
+      var xbTitle = t('xboard.title');
+      xboardBtn.setAttribute('data-label', xbLabel);
+      xboardBtn.setAttribute('title', xbTitle);
+      xboardBtn.setAttribute('aria-label', xbTitle);
     }
 
     if (typeof Pen !== 'undefined' && Pen.buildToolbar) Pen.buildToolbar();

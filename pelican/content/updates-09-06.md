@@ -1,24 +1,23 @@
-Title: Atualizações de Junho no iScrev Notes: Apoio via Stripe, Novo Layout e Código Limpo
+Title: Atualizações de Junho no iScrev Notes: PIX, Novo Layout e Código Limpo
 Date: 2026-06-09 17:00
 Category: Anuncios
-Tags: atualizacoes, stripe, pix, apoio, desenvolvimento, design
+Tags: atualizacoes, pix, apoio, desenvolvimento, design
 Slug: updates-09-06-2026
 Author: WSRicardo
-Summary: Neste mês, o iScrev Notes recebeu atualizações vitais: a integração de pagamentos via Stripe para apoios internacionais, refinamentos na página de doação e uma limpeza profunda na arquitetura legada do projeto.
+Summary: Neste mês, o iScrev Notes recebeu atualizações vitais: refinamentos no apoio via PIX, novo layout e uma limpeza profunda na arquitetura legada do projeto.
 Lang: en
 
 Chegamos a mais uma etapa importante de evolução do iScrev Notes. Junho trouxe novidades não apenas visuais, mas focadas na sustentabilidade a longo prazo do projeto e na qualidade interna do código. 
 
 Como um projeto independente, o iScrev Notes cresce com o tempo, a pesquisa e o apoio da comunidade. O grande foco desta atualização foi tornar esse apoio mais acessível, global e seguro, além de garantir que a aplicação continue leve e rápida.
 
-## Apoio Global com Stripe e PIX Simplificado
+## Apoio via PIX Simplificado
 
-A maior novidade técnica voltada para a comunidade é a **integração com o Stripe**. Até pouco tempo atrás, o suporte ao projeto era limitado ao público brasileiro através de transferências via PIX. Com a nova atualização, usuários do mundo todo agora podem apoiar o iScrev Notes de forma rápida e segura utilizando cartões de crédito.
+O apoio ao projeto acontece por meio de PIX. A página de apoio e o modal interno no diário oferecem a chave para cópia e a transferência é concluída diretamente no aplicativo do banco.
 
 O design da página de apoio (`support.html`) e do modal interno no diário também passou por uma reformulação. A premissa foi abraçar o **minimalismo e a honestidade**. Removemos formulários complexos e caixas de seleção de valores que adicionavam atrito. Agora, o fluxo é o mais limpo possível:
 
-- **Para o Brasil (PT):** O usuário tem acesso direto à nossa chave PIX para copiar, colar no seu banco e definir o valor que sentir no coração, além de poder usar o Stripe.
-- **Internacional (EN):** O botão do Stripe leva direto para o checkout global, com um valor sugerido partindo de 1 dólar, mas permitindo que a contribuição seja livre.
+- **PIX:** O usuário tem acesso direto à chave PIX para copiar, colar no seu banco e definir o valor da contribuição.
 
 Essa abordagem se alinha à nossa filosofia: nada de letras miúdas, taxas escondidas ou processos longos. Apenas um clique ou um "copiar e colar".
 
