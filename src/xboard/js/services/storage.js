@@ -5,12 +5,14 @@ class StorageService {
     this.dbName = 'XBoardDB';
     this.storeName = 'sessions';
     this.db = null;
+    this.currentLessonId = null; // Guarda o ID da aula atualmente aberta
+    this.currentLessonTitle = ''; // Guarda o titulo da aula atualmente aberta
     this.initDB();
   }
 
   initDB() {
     const request = indexedDB.open(this.dbName, 1);
-    
+
     request.onupgradeneeded = (e) => {
       this.db = e.target.result;
       if (!this.db.objectStoreNames.contains(this.storeName)) {
@@ -31,23 +33,23 @@ class StorageService {
   // --- Gerenciamento da Lousa Ativa ---
 
   saveSession(sessionData) {
-    if(!this.db) return;
+    if (!this.db) return;
     const tx = this.db.transaction(this.storeName, 'readwrite');
     const store = tx.objectStore(this.storeName);
     store.put({ id: 'current', data: sessionData, timestamp: Date.now() });
   }
 
   loadSession() {
-    if(!this.db) return;
+    if (!this.db) return;
     const tx = this.db.transaction(this.storeName, 'readonly');
     const store = tx.objectStore(this.storeName);
     const request = store.get('current');
-    
+
     request.onsuccess = (e) => {
       const result = e.target.result;
-      if(result && result.data && window.HistoryManager) {
-        if(!Array.isArray(result.data)) {
-           window.HistoryManager.loadFromStorage(result.data);
+      if (result && result.data && window.HistoryManager) {
+        if (!Array.isArray(result.data)) {
+          window.HistoryManager.loadFromStorage(result.data);
         }
       }
     };
@@ -55,21 +57,24 @@ class StorageService {
 
   // --- Gerenciamento da Biblioteca de Aulas ---
 
-  saveLessonAs(title, callback) {
-    if(!this.db || !window.HistoryManager) return;
-    
+  saveLesson(title, callback) {
+    if (!this.db || !window.HistoryManager) return;
+
     const tx = this.db.transaction(this.storeName, 'readwrite');
     const store = tx.objectStore(this.storeName);
-    
+
     // Captura o estado atual
     const sessionData = {
       boards: window.HistoryManager.boards,
       currentIndex: window.HistoryManager.currentIndex
     };
 
-    const newId = `lesson_${Date.now()}`;
+    // Se já houver uma aula carregada, atualiza ela. Senão cria uma nova.
+    const isNew = !this.currentLessonId;
+    const lessonId = this.currentLessonId || `lesson_${Date.now()}`;
+
     const entry = {
-      id: newId,
+      id: lessonId,
       title: title || 'Aula sem título',
       data: sessionData,
       timestamp: Date.now()
@@ -77,19 +82,21 @@ class StorageService {
 
     const request = store.put(entry);
     request.onsuccess = () => {
-      if(callback) callback(true, entry);
+      this.currentLessonId = lessonId;
+      this.currentLessonTitle = entry.title;
+      if (callback) callback(true, entry, isNew);
     };
     request.onerror = () => {
-      if(callback) callback(false, null);
+      if (callback) callback(false, null, false);
     };
   }
 
   getAllLessons(callback) {
-    if(!this.db) {
-      if(callback) callback([]);
+    if (!this.db) {
+      if (callback) callback([]);
       return;
     }
-    
+
     const tx = this.db.transaction(this.storeName, 'readonly');
     const store = tx.objectStore(this.storeName);
     const request = store.getAll();
@@ -100,42 +107,47 @@ class StorageService {
       const lessons = results.filter(item => item.id !== 'current');
       // Ordena pelas mais recentes
       lessons.sort((a, b) => b.timestamp - a.timestamp);
-      if(callback) callback(lessons);
+      if (callback) callback(lessons);
     };
   }
 
   loadLesson(id, callback) {
-    if(!this.db) return;
+    if (!this.db) return;
     const tx = this.db.transaction(this.storeName, 'readwrite');
     const store = tx.objectStore(this.storeName);
     const request = store.get(id);
 
     request.onsuccess = (e) => {
       const result = e.target.result;
-      if(result && result.data && window.HistoryManager) {
+      if (result && result.data && window.HistoryManager) {
+        // Define que esta é a aula ativa agora
+        this.currentLessonId = id;
+        this.currentLessonTitle = result.title;
         // Carrega para a tela
         window.HistoryManager.loadFromStorage(result.data);
         // Sobrescreve o current para a nova lousa ativa
-        this.saveSession(result.data); 
-        if(callback) callback(true);
+        this.saveSession(result.data);
+        if (callback) callback(true);
       } else {
-        if(callback) callback(false);
+        if (callback) callback(false);
       }
     };
   }
 
   deleteLesson(id, callback) {
-    if(!this.db) return;
+    if (!this.db) return;
     const tx = this.db.transaction(this.storeName, 'readwrite');
     const store = tx.objectStore(this.storeName);
     const request = store.delete(id);
 
     request.onsuccess = () => {
-      if(callback) callback(true);
+      if (callback) callback(true);
     };
   }
 }
 
-window.addEventListener('load', () => {
+/*window.addEventListener('load', () => {
   window.StorageService = new StorageService();
-});
+});*/
+
+export { StorageService };

@@ -1,9 +1,13 @@
-const CACHE_NAME = 'xboard-cache-v3.0.1';
+const CACHE_NAME = 'xboard-cache-v3.1.0';
 const urlsToCache = [
   './index.html',
   './manifest.json',
   './css/style.css',
   './css/modals.css',
+  './assets/icons/icon-192x192.png',
+  './assets/icons/icon-512x512.png',
+  './icons/icon.ico',
+  './js/app.js',
   './js/libs/jspdf.umd.min.js',
   './js/core/canvas-engine.js',
   './js/core/history.js',
